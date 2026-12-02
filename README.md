@@ -5,6 +5,7 @@
 # Dependabot Tools
 - [cli](https://github.com/dependabot/cli) - A tool for testing and debugging Dependabot update jobs.
 - [fetch-metadata](https://github.com/dependabot/fetch-metadata) - Extract information about the dependencies being updated by a Dependabot-generated PR.
+- [bumprisk](https://github.com/hamarshehmhmd/bumprisk) - GitHub Action and CLI that reads the lockfile changes in a dependency update PR (npm, Python) and flags removed or malicious versions, hours-old releases, new install scripts, lost provenance and new vulnerabilities.
 
 ## Snapshot Submissions
 - [spdx-to-dependency-graph-action](https://github.com/jhutchings1/spdx-to-dependency-graph-action) - A GitHub Action that takes SPDX SBOMs and uploads them to GitHub's dependency submission API to power Dependabot alerts
