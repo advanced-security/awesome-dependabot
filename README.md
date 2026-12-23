@@ -5,6 +5,7 @@
 # Dependabot Tools
 - [cli](https://github.com/dependabot/cli) - A tool for testing and debugging Dependabot update jobs.
 - [fetch-metadata](https://github.com/dependabot/fetch-metadata) - Extract information about the dependencies being updated by a Dependabot-generated PR.
+- [dependency-radar](https://github.com/phil-on1407/dependency-radar) - Local-first scanner that traces each vulnerable dependency copy back to the direct dependency you control, complementing Dependabot alerts.
 
 ## Snapshot Submissions
 - [spdx-to-dependency-graph-action](https://github.com/jhutchings1/spdx-to-dependency-graph-action) - A GitHub Action that takes SPDX SBOMs and uploads them to GitHub's dependency submission API to power Dependabot alerts
